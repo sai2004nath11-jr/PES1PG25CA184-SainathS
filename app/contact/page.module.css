@@ -1,0 +1,27 @@
+.title {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #111827;
+}
+
+.subtitle {
+  margin: 4px 0 24px;
+  color: #6b7280;
+}
+
+.email {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.note {
+  margin-top: 14px;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.8rem;
+  }
+}

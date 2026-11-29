@@ -1,0 +1,92 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 560px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-weight: 600;
+  color: #111827;
+}
+
+.field input,
+.field textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.invalid {
+  border-color: #dc2626 !important;
+  background: #fef2f2;
+}
+
+.error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 0.88rem;
+}
+
+.button,
+.mailButton {
+  align-self: flex-start;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover,
+.mailButton:hover {
+  background: #1d4ed8;
+}
+
+.success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #166534;
+}
+
+.success p {
+  margin: 0 0 10px;
+}
+
+.mailButton {
+  display: inline-block;
+  background: #16a34a;
+}
+
+.mailButton:hover {
+  background: #15803d;
+}
+
+@media (max-width: 600px) {
+  .form {
+    padding: 16px;
+  }
+}
