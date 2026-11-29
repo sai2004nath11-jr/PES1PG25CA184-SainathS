@@ -25,7 +25,7 @@ npm run build      # production build check
 2. **Reusable components.** `Navbar` is written once and placed in `app/layout.tsx`, so it appears on every page. `SkillCard` is used on both the Home page and the Skills page, so all skills look the same. `ContactForm` is shared by Home and Contact.
 3. **CSS Modules.** Each page and component has its own `*.module.css` file. Class names are scoped locally, so `.title` on one page cannot clash with `.title` on another. Media queries make the layout responsive on mobile.
 
-`ContactForm.tsx` is the only Client Component (`'use client'`), because it needs state and event handlers to show required-field feedback. Messages are not stored. When the fields are valid, a mailto link opens the user's email app.
+`ContactForm.tsx` is the only Client Component (`'use client'`), because it needs state and event handlers to show required-field feedback. Messages are not stored. When the fields are valid, a link to the GitHub profile is shown.
 
 ## Deploy
 

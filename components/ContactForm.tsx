@@ -4,10 +4,9 @@
 // Messages are NOT stored anywhere (non-persistent form, as required by the brief).
 import { useState, type FormEvent } from "react";
 import styles from "./ContactForm.module.css";
+import { profile } from "@/lib/data";
 
 type Errors = { name?: string; email?: string; message?: string };
-
-const CONTACT_EMAIL = "sainath.portfolio@example.com";
 
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -31,10 +30,6 @@ export default function ContactForm() {
     setErrors(e);
     setReady(Object.keys(e).length === 0);
   }
-
-  const mailto =
-    `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Portfolio enquiry from " + name)}` +
-    `&body=${encodeURIComponent(message + "\n\nFrom: " + name + " (" + email + ")")}`;
 
   return (
     <form className={styles.form} onSubmit={handleSubmit} noValidate>
@@ -80,8 +75,8 @@ export default function ContactForm() {
 
       {ready && (
         <div className={styles.success}>
-          <p>All fields look good, {name}! Click below to send the message from your email app.</p>
-          <a href={mailto} className={styles.mailButton}>Send via Email</a>
+          <p>Thanks, {name}! Your details look good. Messages are not stored here, so please reach me on GitHub.</p>
+          <a href={profile.github} target="_blank" rel="noopener noreferrer" className={styles.mailButton}>Connect on GitHub</a>
         </div>
       )}
     </form>

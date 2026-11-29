@@ -8,8 +8,8 @@ export default function ContactPage() {
     <div>
       <h1 className={styles.title}>Contact Me</h1>
       <p className={styles.subtitle}>
-        Fill in the form below, or email me directly at{" "}
-        <a href={`mailto:${profile.email}`} className={styles.email}>{profile.email}</a>.
+        Fill in the form below, or connect with me on{" "}
+        <a href={profile.github} target="_blank" rel="noopener noreferrer" className={styles.email}>GitHub</a>.
       </p>
       <ContactForm />
       <p className={styles.note}>Note: messages are not stored on this website.</p>

@@ -5,7 +5,6 @@ import styles from "./page.module.css";
 // Route: /about  (app/about/page.tsx)
 const education = [
   { degree: "Master of Computer Applications (MCA)", place: "PES University, Bengaluru", year: "2025 – 2027" },
-  { degree: "Bachelor of Computer Applications (BCA)", place: "Sample College, Bengaluru", year: "2022 – 2025" },
 ];
 
 export default function AboutPage() {

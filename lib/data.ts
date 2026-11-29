@@ -1,4 +1,4 @@
-// Sample portfolio content (synthetic data). Edit these values to personalise the site.
+// Portfolio content for Sainath S. Edit these values to update the site.
 
 export const profile = {
   name: "Sainath S",
@@ -6,7 +6,7 @@ export const profile = {
   intro:
     "I am a Master of Computer Applications student at PES University, Bengaluru. " +
     "I enjoy building clean, responsive web applications with Next.js, React and TypeScript.",
-  email: "sainath.portfolio@example.com",
+  github: "https://github.com/sai2004nath11-jr",
   location: "Bengaluru, India",
 };
 
@@ -38,15 +38,5 @@ export const projects: Project[] = [
     title: "Personal Portfolio",
     description: "This responsive multi-page portfolio built with the Next.js App Router and CSS Modules.",
     tech: ["Next.js", "TypeScript", "CSS Modules"],
-  },
-  {
-    title: "Library Management System",
-    description: "A Java desktop application to issue, return and track books with a relational database.",
-    tech: ["Java", "JDBC", "MySQL"],
-  },
-  {
-    title: "Weather Dashboard",
-    description: "A small web page that searches a city and displays current weather details.",
-    tech: ["HTML", "CSS", "JavaScript"],
   },
 ];

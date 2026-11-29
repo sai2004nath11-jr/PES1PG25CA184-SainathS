@@ -45,6 +45,10 @@ export default function HomePage() {
               </div>
             </article>
           ))}
+          <a href={profile.github} target="_blank" rel="noopener noreferrer" className={styles.project}>
+            <h3>More on GitHub →</h3>
+            <p>See all my repositories and coursework on GitHub.</p>
+          </a>
         </div>
       </section>
 
